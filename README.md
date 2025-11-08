@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Hi, I'm Robin Saji  
 
-<!--
-**robinsajidev/robinsajidev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Java | Spring Boot | React Developer | Aspiring Full Stack Engineer**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🌱 Currently learning **Spring Boot** at Luminar TechnoLabs] and exploring **ReactJS**
+- 💡 Passionate about building web apps and backend systems  
+- 🧠 Practicing **Data Structures & Algorithms** (Java)
+- 🎯 Goal: Become a strong Full Stack Developer and land a developer role in Kerala or Bangalore
+
+---
+
+### 🧰 Tech Stack Learning under Process
+**Languages:** Java, JavaScript (ES6), SQL  
+**Frameworks:** Spring Boot, React, JPA/Hibernate  
+**Databases:** MySQL, PostgreSQL  
+**Tools:** Git, GitHub, Postman, IntelliJ IDEA, VS Code  
+**Others:** HTML5, CSS3, Bootstrap, REST APIs  
+
+---
+
+### 🧩 Projects
+| Project | Description | Tech |
+|----------|--------------|------|
+
+
+---
+
+### 📫 Connect With Me
+[![LinkedIn]
+📧 **Email:** robin.saji.dev@gmail.com  
+🌍 **Portfolio (Coming Soon)**: [github.com/robin-saji](https://github.com/robinsajidev)
+
+---
+
+⭐ *“Code. Learn. Repeat.”*
